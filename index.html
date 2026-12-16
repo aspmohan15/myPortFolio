@@ -1,409 +1,109 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./css/style.css">
-    <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
-    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
-    <title>MyPortFolio</title>
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b0d">
+  <meta name="description" content="Mohan is a product-focused software engineer building thoughtful web, mobile and AI-powered experiences.">
+  <meta property="og:title" content="Mohan — Product Engineer">
+  <meta property="og:description" content="I turn complex problems into clear, useful digital products.">
+  <meta property="og:type" content="website">
+  <title>Mohan — Product Engineer & Full-stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
 </head>
-
 <body>
-    <header class="header">
-        <nav class="nav bg_grid">
-            <div>
-                <a href="#" class="logo_nav">Cyber Mohan Crazy clicks</a>
-            </div>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Mohan home"><span class="brand-mark">M.</span><span>MOHAN<span class="brand-dot">/</span>DEV</span></a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav" id="nav" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#experience">Experience</a><a href="#work">Selected work</a><a href="#toolkit">Toolkit</a>
+      <a class="nav-contact" href="#contact">Let's talk <span>↗</span></a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <p class="eyebrow reveal"><span class="status-dot"></span> SOFTWARE ENGINEER <span class="eyebrow-line"></span> BENGALURU, INDIA</p>
+        <h1 class="hero-title reveal">Building digital<br>things that <em>matter.</em></h1>
+        <p class="hero-intro reveal">I'm Mohan — a product-minded engineer working across frontend, backend and mobile. I enjoy turning complex ideas into fast, intuitive experiences people love using.</p>
+        <div class="hero-actions reveal"><a class="button button-primary magnetic" href="#work">Explore my work <span>↘</span></a><a class="text-link" href="mailto:aspmohan15@gmail.com">Get in touch <span>↗</span></a></div>
+        <div class="hero-meta reveal"><span>5 YEARS IN SOFTWARE</span><span class="meta-divider"></span><span>WEB · MOBILE · PRODUCT</span></div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
+        <div class="visual-card">
+          <div class="visual-card-top"><span>ENGINEERING / 001</span><span class="live-indicator">● AVAILABLE FOR CONVERSATION</span></div>
+          <div class="visual-monogram">M<span>.</span></div>
+          <div class="visual-card-bottom"><span>Curiosity → Craft<br>Ideas → Interfaces</span><span class="visual-coordinate">12°58' N<br>77°35' E</span></div>
+        </div>
+        <span class="float-tag tag-one">React / Next.js</span><span class="float-tag tag-two">Node / PostgreSQL</span><span class="float-tag tag-three">AI curious ↗</span>
+      </div>
+      <a class="scroll-cue" href="#about"><span class="scroll-line"></span> SCROLL TO EXPLORE</a>
+    </section>
 
-            <div class="navb_menu" id="navb_menu">
-                <ul class="nav_list">
-                    <li class="nav_items"><a href="#home" class="nav_link active">Home</a></li>
-                    <li class="nav_items"><a href="#about" class="nav_link active">About Me</a></li>
-                    <li class="nav_items"><a href="#skills" class="nav_link active">Skills</a></li>
-                    <li class="nav_items"><a href="#hobies" class="nav_link active">Hobbies</a></li>
-                    <li class="nav_items"><a href="#contact" class="nav_link active">Contact</a></li>
-                    <li class="nav_items"><a href="#projects" class="nav_link active">Projects</a></li>
-                </ul>
-            </div>
-            <div class="menu_toggle" id="menu_toggle">
-                <button class="button">Menu</button>
-            </div>
-        </nav>
-    </header>
-    <main class="main">
-        <!-- home -->
-        <section class="home bg_grid" id="home">
-            <div class="home_data" data-aos="fade-right">
-                <!-- effects on AOS -->
-                <h1 class="home_title">Hello I'm <br><span class="home_title_color">Mohan</span></h1>
-                <a href="#contact" class="button">contact</a>
-            </div>
-            <div class="home_social">
-                <a href="https://www.instagram.com/crazy_clicks_24.7/" target="_blank" class="home-social-icon"
-                    data-aos="fade-up" data-aos-duration="1000"><i class='bx bxl-instagram'></i></a>
-                <a href="https://www.youtube.com/channel/UCemDn-bLxazWw58I8eeFwKQ" target="_blank"
-                    class="home-social-icon" data-aos="fade-up" data-aos-duration="1300"><i
-                        class='bx bxl-youtube'></i></a>
-                <a href="https://www.linkedin.com/in/mohan-p-2b520417b/" target="_blank" class="home-social-icon"
-                    data-aos="fade-up" data-aos-duration="1600"><i class='bx bxl-linkedin'></i></a>
-                <a href="https://crazytechpark.blogspot.com/" target="_blank" class="home-social-icon"
-                    data-aos="fade-up" data-aos-duration="1600"><i class='bx bxl-blogger'></i></a>
-                <a href="https://twitter.com/crazymohan2001" target="_blank" class="home-social-icon" data-aos="fade-up"
-                    data-aos-duration="1600"><i class='bx bxl-twitter'></i></a>
-            </div>
-            <div class="home_img" data-aos="fade-right" data-aos-duration="1000">
-                <img src="./images/mohan.jpg" alt="">
-            </div>
-        </section>
-        <!-- About -->
-        <section class="about section" id="about">
-            <h2 class="section_title" data-aos="fade-up" data-aos-duration="700">About</h2>
-            <div class="about_container bg_grid">
-                <!-- <div class="about_img">
+    <section class="intro section-wrap section-pad" id="about">
+      <div class="section-kicker reveal"><span>01 / ABOUT</span><span class="kicker-rule"></span><span>A LITTLE CONTEXT</span></div>
+      <div class="intro-layout">
+        <h2 class="section-heading reveal">Engineer by role.<br><em>Problem solver</em><br>by instinct.</h2>
+        <div class="intro-copy reveal">
+          <p class="large-copy">I work at the intersection of product thinking and software engineering — from shaping a clean interface to connecting the systems behind it.</p>
+          <p>Over the past five years, I've contributed to enterprise commerce experiences and built independent products across web and mobile. I care about thoughtful UX, maintainable architecture, performance and the details that make software feel effortless.</p>
+          <div class="quick-facts"><div><strong>05<span>+</span></strong><small>YEARS BUILDING</small></div><div><strong>03</strong><small>PRODUCTS IN FOCUS</small></div><div><strong>∞</strong><small>THINGS TO LEARN</small></div></div>
+        </div>
+      </div>
+    </section>
 
+    <section class="experience section-wrap section-pad" id="experience">
+      <div class="section-kicker reveal"><span>02 / EXPERIENCE</span><span class="kicker-rule"></span><span>WHERE I'VE BUILT</span></div>
+      <div class="section-topline"><h2 class="section-heading reveal">Work that <em>ships.</em></h2><p class="section-note reveal">A selection of teams, products and problems I've had the chance to work on.</p></div>
+      <div class="timeline">
+        <article class="timeline-item reveal"><div class="timeline-date">FEB 2022 — PRESENT*</div><div class="timeline-main"><div class="timeline-heading"><h3>Senior Product Engineer</h3><span class="company">Aditya Birla Fashion & Retail</span></div><p>Contributing to multi-brand enterprise e-commerce experiences, building responsive interfaces and product journeys with React, Next.js, Redux and JavaScript.</p><div class="tag-list"><span>React</span><span>Next.js</span><span>Redux / Saga</span><span>Node.js</span><span>REST APIs</span><span>Commerce</span></div></div><span class="timeline-arrow">↗</span></article>
+        <article class="timeline-item reveal"><div class="timeline-date">AUG 2022 — JAN 2023*</div><div class="timeline-main"><div class="timeline-heading"><h3>Product Engineer</h3><span class="company">2hub Travel</span></div><p>Worked on frontend product experiences, translating requirements into practical, user-facing application features.</p><div class="tag-list"><span>JavaScript</span><span>React</span><span>Frontend</span></div></div><span class="timeline-arrow">↗</span></article>
+        <article class="timeline-item reveal"><div class="timeline-date">JAN 2022 — AUG 2022*</div><div class="timeline-main"><div class="timeline-heading"><h3>Engineering Intern</h3><span class="company">Kalanju</span></div><p>Built and supported web application features while developing foundations in modern frontend engineering.</p><div class="tag-list"><span>Web development</span><span>JavaScript</span><span>UI</span></div></div><span class="timeline-arrow">↗</span></article>
+      </div>
+      <p class="footnote">*Dates are reproduced from my previous profile and may overlap across concurrent engagements. I’m refining the timeline.</p>
+    </section>
 
-                </div> -->
+    <section class="work section-wrap section-pad" id="work">
+      <div class="section-kicker reveal"><span>03 / SELECTED WORK</span><span class="kicker-rule"></span><span>IDEAS MADE REAL</span></div>
+      <div class="section-topline"><h2 class="section-heading reveal">A few things<br><em>I've put in motion.</em></h2><p class="section-note reveal">Personal products and engineering explorations beyond my day-to-day work.</p></div>
+      <div class="project-grid">
+        <article class="project-card project-feature reveal"><div class="project-art rydro-art"><div class="art-label">01 / MOBILITY</div><div class="road road-a"></div><div class="road road-b"></div><div class="route-pin">↗</div><div class="art-word">RYDRO</div><div class="art-caption">FIND YOUR PEOPLE. FIND YOUR ROAD.</div></div><div class="project-info"><div><h3>Rydro</h3><p>A motorcycle ride-matching experience that helps riders discover people heading in the same direction, connect and ride together.</p></div><span class="project-index">01</span><div class="project-tags"><span>Expo / React Native</span><span>Fastify</span><span>PostgreSQL</span><span>Redis</span><span>WebSockets</span></div></div></article>
+        <article class="project-card reveal"><div class="project-art warhawks-art"><div class="art-label">02 / SPORTS TECH</div><div class="cricket-ball"></div><div class="warhawks-word">WAR<br>HAWKS<span>.</span></div><div class="art-caption">THE TOURNAMENT, ORGANISED.</div></div><div class="project-info"><div><h3>Warhawks</h3><p>A cricket tournament management platform for editions, teams, players, fixtures, standings and operations.</p></div><span class="project-index">02</span><div class="project-tags"><span>React</span><span>Vite</span><span>Express</span><span>Supabase</span><span>PostgreSQL</span></div></div></article>
+        <article class="project-card reveal"><div class="project-art argynix-art"><div class="art-label">03 / CONNECTED DEVICES</div><div class="signal signal-one"></div><div class="signal signal-two"></div><div class="signal-core">A<span>.</span></div><div class="art-caption">HARDWARE MEETS THE WEB.</div></div><div class="project-info"><div><h3>ARGYNIX</h3><p>An IoT web platform connecting device setup and telemetry with backend services, ThingsBoard and MQTT.</p></div><span class="project-index">03</span><div class="project-tags"><span>React</span><span>Node.js</span><span>Prisma</span><span>MQTT</span><span>ThingsBoard</span></div></div></article>
+        <article class="project-card reveal"><div class="project-art ai-art"><div class="art-label">04 / AI + COMMERCE</div><div class="ai-orb"><span>AI</span></div><div class="ai-lines"></div><div class="art-caption">A MORE HUMAN WAY TO SHOP.</div></div><div class="project-info"><div><h3>Conversational shopping assistant</h3><p>Contributing to an in-house AI shopping assistant initiative exploring how natural-language conversations can help customers find relevant products.</p></div><span class="project-index">04</span><div class="project-tags"><span>Product engineering</span><span>AI exploration</span><span>Commerce UX</span></div></div></article>
+      </div>
+      <p class="work-note">Enterprise commerce experience includes work across multiple ABFRL brand storefronts. Personal project descriptions reflect my contribution and current project scope.</p>
+    </section>
 
-                <div class="about_text_container">
-                    <h2 class="about_subtitle" data-aos="fade" data-aos-duration="1500">Small Intro About Me</h2>
-                    <div class="about_text_para" data-aos="flip-down" data-aos-duration="6000">
-                        <p class="about_text">
-                            As you know <strong> I am mohan </strong> or (crazy Mohan) &#128519;,<br> Completed
-                            <q>Bachelor Degree</q><br> at<br> <strong>Kongu Engineering College <br></strong> in<br>
-                            <b><sub>Computer Science And Engineering</sub></b><br>Done My <q>Diploma</q><br>
-                            at<br>
-                            <strong>Sakthi Polytechnic College </strong> <br>And completed My
-                            <q>schooling's</q> <br>at<br> <b> Mahidhar Academy Higher Secondary School</b>
-                        </p>
-                    </div>
+    <section class="toolkit section-wrap section-pad" id="toolkit">
+      <div class="section-kicker reveal"><span>04 / TOOLKIT</span><span class="kicker-rule"></span><span>HOW I BUILD</span></div>
+      <div class="toolkit-layout"><h2 class="section-heading reveal">The tools are<br>only the <em>beginning.</em></h2><div class="toolkit-groups reveal">
+        <div class="toolkit-row"><span class="toolkit-label">FRONTEND</span><div class="toolkit-items">JavaScript · TypeScript · React · Next.js · React Native · Expo · Redux · HTML · CSS / SCSS</div></div>
+        <div class="toolkit-row"><span class="toolkit-label">BACKEND</span><div class="toolkit-items">Node.js · Express · Fastify · REST APIs · WebSockets · BFF</div></div>
+        <div class="toolkit-row"><span class="toolkit-label">DATA</span><div class="toolkit-items">PostgreSQL · Supabase · Redis · Prisma</div></div>
+        <div class="toolkit-row"><span class="toolkit-label">PLATFORM</span><div class="toolkit-items">Docker · Linux · Nginx · PM2 · Git · CI/CD · AWS fundamentals</div></div>
+        <div class="toolkit-row"><span class="toolkit-label">EXPLORING</span><div class="toolkit-items">LLMs · Prompt engineering · RAG · Embeddings · Vector search · AI-assisted development</div></div>
+      </div></div>
+    </section>
 
+    <section class="beyond section-wrap section-pad">
+      <div class="section-kicker reveal"><span>05 / BEYOND CODE</span><span class="kicker-rule"></span><span>STAY CURIOUS</span></div>
+      <div class="beyond-layout"><h2 class="section-heading reveal">Always making<br>room for <em>curiosity.</em></h2><div class="beyond-copy reveal"><p>Outside engineering, I enjoy photography, visual design, exploring new places and learning how things work. I believe good products come from being curious about the world beyond a screen.</p><div class="interest-list"><span>PHOTOGRAPHY</span><span>DESIGN</span><span>TRAVEL</span><span>TECH MEETUPS</span></div></div></div>
+    </section>
 
-                </div>
-        </section>
-        <!-- skills -->
-        <section class="skills section" id="skills">
-            <h2 class="section_title" data-aos="fade-up" data-aos-duration="700">Skills</h2>
-            <div class="skills_container bd_grid">
-                <div>
-                    <h2 class="skills_subtittle" data-aos="fade-up" data-aos-duration="900">Professional Skills</h2>
-                    <p class="skills_text" data-aos="fade-up" data-aos-duration="1000"> My skills are My weapons to
-                        survive
-                    </p>
-
-                    <!-------------html----------------->
-                    <div class="skills_data" data-aos="fade-right">
-                        <div class="skills_name">
-                            <i class='bx bxl-html5 skill_icon'></i>
-
-                            <span class="skill_name">HTML</span>
-                        </div>
-                        <div><span class="skill_percentage">99%</span></div>
-
-                        <div class="skill_bar skill_html"></div>
-                    </div>
-                    <!-------------css----------------->
-                    <div class="skills_data" data-aos="fade-right" data-aos-duration="700">
-                        <div class="skills_name">
-                            <i class='bx bxl-css3 skill_icon'></i>
-
-                            <span class="skill_name">CSS</span>
-                        </div>
-                        <div><span class="skill_percentage">99%</span></div>
-
-                        <div class="skill_bar skill_css"></div>
-                    </div>
-                    <!-------------JS----------------->
-                    <div class="skills_data" data-aos="fade-right" data-aos-duration="900">
-                        <div class="skills_name">
-                            <i class='bx bx-package skill_icon'></i>
-                            <span class="skill_name">JAVASCRIPT</span>
-                        </div>
-                        <div><span class="skill_percentage">90%</span></div>
-                        <div class="skill_bar skill_js"></div>
-                    </div>
-                    <!-------------react----------------->
-                    <div class="skills_data" data-aos="fade-right" data-aos-duration="1200">
-                        <div class="skills_name">
-                            <i class='bx bx-mobile-landscape skill_icon'></i>
-                            <span class="skill_name">REACT JS</span>
-                        </div>
-                        <div><span class="skill_percentage">90%</span></div>
-                        <div class="skill_bar skill_react"></div>
-                    </div>
-                    <!-------------Next js----------------->
-                    <div class="skills_data" data-aos="fade-right" data-aos-duration="1200">
-                        <div class="skills_name">
-                            <i class='bx bx-mobile-landscape skill_icon'></i>
-                            <span class="skill_name">NEXT JS</span>
-                        </div>
-                        <div><span class="skill_percentage">95%</span></div>
-                        <div class="skill_bar skill_next"></div>
-                    </div>
-                    <!-------------Node----------------->
-                    <div class="skills_data" data-aos="fade-right" data-aos-duration="1200">
-                        <div class="skills_name">
-                            <i class='bx bxl-nodejs skill_icon'></i>
-                            <span class="skill_name">NODE JS</span>
-                        </div>
-                        <div><span class="skill_percentage">70%</span></div>
-                        <div class="skill_bar skill_node"></div>
-                    </div>
-                    <!-------------ui/ux----------------->
-                    <div class="skills_data" data-aos="fade-right" data-aos-duration="1500">
-                        <div class="skills_name">
-                            <i class='bx bx-chalkboard skill_icon'></i>
-                            <span class="skill_name">UI/UX</span>
-                        </div>
-                        <div><span class="skill_percentage">75%</span></div>
-                        <div class="skill_bar skill_ui"></div>
-                    </div>
-                    <!-------------Graphic design----------------->
-                    <div class="skills_data" data-aos="fade-right" data-aos-duration="1700">
-                        <div class="skills_name">
-                            <i class='bx bx-pencil skill_icon'></i>
-                            <span class="skill_name">GRAPHIC DESIGN</span>
-                        </div>
-                        <div><span class="skill_percentage">65%</span></div>
-                        <div class="skill_bar skill_gd"></div>
-                    </div>
-                    <!-------------Photography----------------->
-                    <div class="skills_data" data-aos="fade-right" data-aos-duration="1900">
-                        <div class="skills_name">
-                            <i class='bx bxs-camera skill_icon'></i>
-                            <span class="skill_name">Photography</span>
-                        </div>
-                        <div><span class="skill_percentage">99%</span></div>
-                        <div class="skill_bar skill_photography"></div>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <!-- Education -->
-        <section class="education section" id="hobies">
-            <h2 class="section_title" data-aos="fade-right" data-aos-duration="1000">Hobbies</h2>
-            <div class="education_container bg_grid" data-aos="fade-right" data-aos-duration="1700">
-                <div class="education_img" data-aos="fade-right" data-aos-duration="1300">
-                    <img src="./images/education.jpg" alt="" class="education_img">
-                    <h5>Interest To reading books &#129321;</h1>
-                </div>
-                <div class="education_img" data-aos="fade-right" data-aos-duration="1300">
-                    <img src="./images/camera.jpg" alt="" class="education_img">
-                    <h5>Passionate Photography &#128519;</h1>
-                </div>
-                <div class="education_img" data-aos="fade-right" data-aos-duration="1300">
-                    <img src="./images/graphic.jpg" alt="" class="education_img">
-                    <h5>At some times I am good graphic Designer&#128540;</h1>
-                </div>
-                <div class="education_img" data-aos="fade-right" data-aos-duration="1300">
-                    <img src="./images/code.jpg" alt="" class="education_img">
-                    <h5>Some times mad about Coding&#128541;</h1>
-                </div>
-                <div class="education_img" data-aos="fade-right" data-aos-duration="1300">
-                    <img src="./images/code.jpg" alt="" class="education_img">
-                    <h5>Write some Blogs&#128541;</h1>
-                </div>
-                <div class="education_img" data-aos="fade-right" data-aos-duration="1300">
-                    <img src="./images/skills.jpg" alt="" class="education_img">
-                    <h5>Do some creative works &#128539;</h1>
-                </div>
-            </div>
-        </section>
-        <section class="education section" id="projects">
-            <h2 class="section_title" data-aos="fade-right" data-aos-duration="1000">Projects</h2>
-            <div class="education_container bg_grid" data-aos="fade-right" data-aos-duration="1700">
-                
-                <div class="education_img" data-aos="fade-right" data-aos-duration="1300">
-                    <img src="./images/allensoly.png" alt="" class="education_img">
-                    <div class="project_description">
-                        <h5>Allen solly</h5>
-                        <a href="https://allensolly.abfrl.in/" target="_blank">
-                            <h5> &#128073 &nbsp;( live link )</h5>
-                        </a>
-                    </div>
-                </div>
-                <div class="education_img" data-aos="fade-right" data-aos-duration="1300">
-                    <img src="./images/vanheusenindia.png" alt="" class="education_img">
-                    <div class="project_description">
-                        <h5>vanheusenindia</h5>
-                        <a href="https://vanheusenindia.abfrl.in" target="_blank">
-                            <h5> &#128073 &nbsp;( live link )</h5>
-                        </a>
-                    </div>
-                </div>
-                <div class="education_img" data-aos="fade-right" data-aos-duration="1300">
-                    <img src="./images/louisphilippe.png" alt="" class="education_img">
-                    <div class="project_description">
-                        <h5>louisphilippe</h5>
-                        <a href="https://louisphilippe.abfrl.in" target="_blank">
-                            <h5> &#128073 &nbsp;( live link )</h5>
-                        </a>
-                    </div>
-                    </div>
-                  
-                  <div class="education_img" data-aos="fade-right" data-aos-duration="1300">
-                    <img src="./images/peterengland.png" alt="" class="education_img">
-                    <div class="project_description">
-                        <h5>Peter England</h5>
-                        <a href="https://peterengland.abfrl.in" target="_blank">
-                            <h5> &#128073 &nbsp;( live link )</h5>
-                        </a>
-                    </div>
-                    </div>
-                  
-                  <div class="education_img" data-aos="fade-right" data-aos-duration="1300">
-                    <img src="./images/reebok.png" alt="" class="education_img">
-                    <div class="project_description">
-                        <h5>Reebok</h5>
-                        <a href="https://reebok.abfrl.in" target="_blank">
-                            <h5> &#128073 &nbsp;( live link )</h5>
-                        </a>
-                    </div>
-                </div>
-                  
-                  <div class="education_img" data-aos="fade-right" data-aos-duration="1300">
-                    <img src="./images/aeo.png" alt="" class="education_img">
-                    <div class="project_description">
-                        <h5>American Eagle</h5>
-                        <a href="https://aeo.abfrl.in" target="_blank">
-                            <h5> &#128073 &nbsp;( live link )</h5>
-                        </a>
-                    </div>
-                  </div>
-                  <div class="education_img" data-aos="fade-right" data-aos-duration="1300">
-                    <img src="./images/simoncarter.png" alt="" class="education_img">
-                    <div class="project_description">
-                        <h5>Simon carter</h5>
-                        <a href="https://simoncarter.abfrl.in" target="_blank">
-                            <h5> &#128073 &nbsp;( live link )</h5>
-                        </a>
-                    </div>
-                  </div>
-                  <div class="education_img" data-aos="fade-right" data-aos-duration="1300">
-                    <img src="./images/forever21.png" alt="" class="education_img">
-                    <div class="project_description">
-                        <h5>forever21</h5>
-                        <a href="https://forever21.abfrl.in" target="_blank">
-                            <h5> &#128073 &nbsp;( live link )</h5>
-                        </a>
-                    </div>
-                  </div>
-                  <div class="education_img" data-aos="fade-right" data-aos-duration="1300">
-                    <img src="./images/thecollective.png" alt="" class="education_img">
-                    <div class="project_description">
-                        <h5>The Collective</h5>
-                        <a href="https://www.thecollective.in/" target="_blank">
-                            <h5> &#128073 &nbsp;( live link )</h5>
-                        </a>
-                    </div>
-                  </div>
-                <div class="education_img" data-aos="fade-right" data-aos-duration="1300">
-                    <img src="./images/projects.jpg" alt="" class="education_img">
-                    <div class="project_description">
-                        <h5>Codingmart internal CRM</h5>
-                        <a href="https://kalanju.com" target="_blank">
-                            <h5> &#128073 &nbsp;( live link )</h5>
-                        </a>
-                    </div>
-                </div>
-                <div class="education_img" data-aos="fade-right" data-aos-duration="1300">
-                    <img src="./images/projects.jpg" alt="" class="education_img">
-                    <div class="project_description">
-                        <h5>Crazy shopping</h5>
-                        <a href="https://shopping-cart-kappa-one.vercel.app/" target="_blank">
-                            <h5> &#128073 &nbsp;( live link )</h5>
-                        </a>
-                    </div>
-                </div>
-                <div class="education_img" data-aos="fade-right" data-aos-duration="1300">
-                    <img src="./images/projects.jpg" alt="" class="education_img">
-                    <div class="project_description">
-                        <h5>Crazy Blogs</h5>
-                        <a href="https://react-firebase-blog-website.vercel.app/" target="_blank">
-                            <h5> &#128073 &nbsp;( live link )</h5>
-                        </a>
-                    </div>
-                </div>
-                <div class="education_img" data-aos="fade-right" data-aos-duration="1300">
-                    <img src="./images/projects.jpg" alt="" class="education_img">
-                    <div class="project_description">
-                        <h5>Application Deployment (UI)</h5>
-                        <a href="https://youthful-wright-7b2c2f.netlify.app/" target="_blank">
-                            <h5> &#128073 &nbsp;( live link )</h5>
-                        </a>
-                    </div>
-                </div>
-                <div class="education_img" data-aos="fade-right" data-aos-duration="1300">
-                    <img src="./images/projects.jpg" alt="" class="education_img">
-                    <div class="project_description">
-                        <h5>Apple AirPods Clone</h5>
-                        <a href="https://keen-archimedes-fc62d6.netlify.app/" target="_blank">
-                            <h5> &#128073 &nbsp;( live link )</h5>
-                        </a>
-                    </div>
-                </div>
-                <div class="education_img" data-aos="fade-right" data-aos-duration="1300">
-                    <img src="./images/projects.jpg" alt="" class="education_img">
-                    <div class="project_description">
-                        <h5>MERN Blog</h5>
-                        <a href="https://task3-dep-final.herokuapp.com" target="_blank">
-                            <h5> &#128073 &nbsp;( live link )</h5>
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <!-- contact -->
-        <section class="contact section" id="contact">
-            <h2 class="section_title" data-aos="fade-right" data-aos-duration="1000">Contact</h2>
-            <div class="contact_container bg_grid" data-aos="flip-down" data-aos-duration="1000">
-                <form action="#" class="contact_form" data-aos="fade-right" data-aos-duration="1300">
-                    <input type="text" placeholder="name" class="control_input" data-aos="fade" data-aos-duration="500">
-                    <input type="email" placeholder="email" class="control_input" data-aos="fade"
-                        data-aos-duration="100">
-                    <textarea name="" id="" cols="0" rows="10" class="control_input" data-aos="fade"
-                        data-aos-duration="100"></textarea>
-                    <div data-aos="slide-right" data-aos-duration="1000">
-                        <input type="button" value="send" class="button_control button">
-                    </div>
-                </form>
-            </div>
-        </section>
-        <!-----foter section ------>
-        <footer class="footer">
-            <div class="footer-social-media">
-                <a href="https://www.instagram.com/crazy_clicks_24.7/" class="footer-icon">
-                    <i class='bx bxl-instagram'></i>
-                </a>
-                <a href="https://www.youtube.com/channel/UCemDn-bLxazWw58I8eeFwKQ" class="footer-icon">
-                    <i class='bx bxl-youtube'></i>
-                </a>
-                <a href="https://www.linkedin.com/in/mohan-p-2b520417b/" class="footer-icon">
-                    <i class='bx bxl-linkedin'></i>
-                </a>
-                <a href="https://crazytechpark.blogspot.com/" class="footer-icon">
-                    <i class='bx bxl-blogger'></i>
-                </a>
-                <a href="https://twitter.com/crazymohan2001" class="footer-icon">
-                    <i class='bx bxl-twitter'></i>
-                </a>
-            </div>
-            <div class="developed-by">
-                Developed by Mohan
-            </div>
-        </footer>
-    </main>
+    <section class="contact section-wrap section-pad" id="contact">
+      <div class="section-kicker reveal"><span>06 / CONTACT</span><span class="kicker-rule"></span><span>YOUR TURN</span></div>
+      <div class="contact-panel reveal"><p class="eyebrow">HAVE A GOOD PROBLEM TO SOLVE?</p><h2>Let's make<br><em>something useful.</em></h2><p class="contact-copy">Open to conversations about product engineering, frontend, full-stack opportunities and interesting ideas.</p><a class="button button-primary magnetic" href="mailto:aspmohan15@gmail.com?subject=Let's%20connect">Say hello <span>↗</span></a><div class="contact-email">aspmohan15@gmail.com</div></div>
+    </section>
+  </main>
+  <footer class="footer section-wrap"><a class="brand" href="#home"><span class="brand-mark">M.</span><span>MOHAN<span class="brand-dot">/</span>DEV</span></a><div class="footer-links"><a href="https://www.linkedin.com/in/mohan-p-2b520417b/" target="_blank" rel="noreferrer">LINKEDIN ↗</a><a href="https://github.com/aspmohan15" target="_blank" rel="noreferrer">GITHUB ↗</a><a href="mailto:aspmohan15@gmail.com">EMAIL ↗</a></div><span class="copyright">© <span id="year"></span> MOHAN. BUILT WITH CURIOSITY.</span></footer>
+  <script src="./script/script.js"></script>
 </body>
-<script src="./script/script.js"></script>
-<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-<script>
-    AOS.init({
-        duration: 1000,
-        once: false,
-    });
-</script>
-
 </html>
