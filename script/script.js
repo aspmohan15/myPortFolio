@@ -1,30 +1,52 @@
-// show the menu
+(() => {
+  const menuButton = document.getElementById('menu-toggle');
+  const nav = document.getElementById('nav');
+  const closeMenu = () => {
+    nav?.classList.remove('open');
+    menuButton?.setAttribute('aria-expanded', 'false');
+    document.body.classList.remove('menu-open');
+  };
+  menuButton?.addEventListener('click', () => {
+    const isOpen = nav.classList.toggle('open');
+    menuButton.setAttribute('aria-expanded', String(isOpen));
+    document.body.classList.toggle('menu-open', isOpen);
+  });
+  nav?.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
 
-const showMenu = (menu_toggleId, navId) => {
-    const toggle = document.getElementById(menu_toggleId),
-        nav = document.getElementById(navId)
+  const revealItems = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -35px 0px' });
+    revealItems.forEach(item => observer.observe(item));
+  } else {
+    revealItems.forEach(item => item.classList.add('is-visible'));
+  }
 
-    if (toggle && nav) {
-        toggle.addEventListener('click', () => {
-            nav.classList.toggle('show')
-        });
-    }
-}
+  const glow = document.querySelector('.cursor-glow');
+  if (glow && window.matchMedia('(hover: hover) and (pointer: fine)').matches && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    window.addEventListener('pointermove', event => {
+      glow.style.left = event.clientX + 'px';
+      glow.style.top = event.clientY + 'px';
+    }, { passive: true });
+  }
 
-showMenu('menu_toggle', 'navb_menu')
+  document.querySelectorAll('.magnetic').forEach(button => {
+    if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    button.addEventListener('pointermove', event => {
+      const rect = button.getBoundingClientRect();
+      const x = event.clientX - rect.left - rect.width / 2;
+      const y = event.clientY - rect.top - rect.height / 2;
+      button.style.transform = `translate(${x * 0.10}px, ${y * 0.16}px)`;
+    });
+    button.addEventListener('pointerleave', () => button.style.transform = '');
+  });
 
-// TO ACTIVATE OR REMOVE THE selection
-
-const navlink = document.querySelectorAll('.nav_link')
-navlink.forEach(n => n.classList.remove('active'))
-
-function linkAction() {
-    navlink.forEach(n => n.classList.remove('active'))
-    this.classList.add('active')
-
-    const navMenu = document.getElementById('navb_menu')
-    navMenu.classList.remove('show')
-
-}
-
-navlink.forEach(n => n.addEventListener('click', linkAction))
+  const year = document.getElementById('year');
+  if (year) year.textContent = new Date().getFullYear();
+})();
