@@ -403,3 +403,95 @@ a:focus-visible,button:focus-visible{outline:3px solid #88a94b;outline-offset:4p
 @media(prefers-reduced-motion:reduce){
  .site-header,.nav a,.project-card,.reveal{transition:none!important}
 }
+
+
+/* Global readability pass — stronger hierarchy and accessible contrast */
+:root{
+ --ink:#1d1d1f;
+ --muted:#51545a;
+ --muted-2:#6b6e73;
+ --line:rgba(29,29,31,.15);
+ --accent:#648b32;
+ --accent-soft:#edf3e5;
+ --blue:#0071e3;
+ --sans:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue",Arial,sans-serif;
+}
+body{
+ color:var(--ink);
+ font-family:var(--sans);
+ font-size:17px;
+ line-height:1.65;
+ font-weight:400;
+ letter-spacing:-.012em;
+}
+p{color:var(--muted)}
+.section-kicker,.eyebrow,.hero-meta,.scroll-cue,.timeline-date,.toolkit-label,.art-label,.art-caption,.copyright,.footer-links,.work-note{
+ color:#55585e;
+}
+.eyebrow,.section-kicker,.hero-meta,.scroll-cue,.timeline-date,.toolkit-label,.art-label,.art-caption,.copyright,.footer-links,.work-note{
+ font-size:10px;
+ font-weight:600;
+}
+.nav{color:#34363a;font-size:13px;font-weight:500}
+.brand{font-size:12px}
+.hero-title{font-weight:680}
+.hero-intro{color:#51545a;font-size:18px;line-height:1.7;font-weight:400}
+.text-link{font-size:14px;font-weight:600}
+.button{font-size:14px;font-weight:650}
+.section-heading{font-weight:680}
+.section-note{color:#51545a;font-size:15px;line-height:1.7}
+.large-copy{font-size:23px;font-weight:500;line-height:1.5;color:#292a2d}
+.intro-copy>p:not(.large-copy),.beyond-copy>p{color:#51545a;font-size:15px;line-height:1.85}
+.quick-facts small{color:#55585e;font-size:9px;font-weight:600}
+.timeline-item{padding:29px 30px}
+.timeline-date{color:#496b24;background:#edf3e5;font-size:10px;font-weight:650}
+.timeline-heading h3{font-size:23px;font-weight:650;color:#1d1d1f}
+.company{color:#526f30;font-size:14px;font-weight:550}
+.timeline-main p{color:#51545a;font-size:16px;line-height:1.8}
+.tag-list span,.project-tags span{color:#44474c;font-size:10px;font-weight:500}
+.timeline-arrow{color:#526f30}
+.project-info h3{font-size:24px;font-weight:650;color:#1d1d1f}
+.project-info p{font-size:15px;line-height:1.8;color:#51545a}
+.project-index{color:#0071e3;font-size:12px;font-weight:650}
+.work-note{font-size:11px;line-height:1.8;color:#62656b}
+.toolkit-label{color:#496b24;font-size:11px;font-weight:700}
+.toolkit-items{color:#34363a;font-size:15px;line-height:1.8}
+.beyond-copy .interest-list span{color:#3e4146;font-size:10px;font-weight:650}
+.contact-panel .eyebrow{color:#d4d7dc}
+.contact-panel h2{font-weight:680}
+.contact-copy{color:#d0d2d6;font-size:16px;line-height:1.8}
+.contact-email{font-size:12px;color:#f0f1f3}
+.footer-links{font-size:10px;font-weight:650}
+.copyright{font-size:9px;color:#62656b}
+.workbench-label,.workbench-footer{font-size:9px}
+.art-label,.art-caption{font-size:10px;font-weight:650;color:#50545a}
+.score-ui-head,.device-ui-head,.chat-ui-head,.ride-ui-head{font-size:11px}
+.ride-route small,.ride-person small,.score-teams small,.device-reading small{font-size:10px}
+.ride-person b,.score-teams span{font-size:12px}
+.device-ui-foot{font-size:9px}
+.chat-bubble{font-size:12px;line-height:1.55}
+.chat-prompt{font-size:11px}
+@media(max-width:900px){
+ body{font-size:16px}
+ .timeline-item{padding:23px}
+ .timeline-main p{font-size:15px}
+}
+@media(max-width:700px){
+ body{font-size:16px;line-height:1.65}
+ .nav{font-size:clamp(28px,8vw,38px);font-weight:650}
+ .hero-intro{font-size:16px;line-height:1.75}
+ .section-note{font-size:14px}
+ .large-copy{font-size:21px}
+ .intro-copy>p:not(.large-copy),.beyond-copy>p{font-size:14px}
+ .timeline-item{padding:20px 18px}
+ .timeline-date{font-size:9px}
+ .timeline-heading h3{font-size:21px}
+ .company{font-size:13px}
+ .timeline-main p{font-size:14px;line-height:1.8}
+ .tag-list span,.project-tags span{font-size:9px}
+ .project-info h3{font-size:21px}
+ .project-info p{font-size:14px;line-height:1.75}
+ .toolkit-items{font-size:14px}
+ .contact-copy{font-size:14px}
+ .copyright{font-size:8px}
+}
