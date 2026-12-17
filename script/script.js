@@ -3,6 +3,7 @@
   const nav = document.getElementById('nav');
   const body = document.body;
   const mobileQuery = window.matchMedia('(max-width: 700px)');
+  let savedScrollY = 0;
   const header = document.querySelector('.site-header');
   const updateHeader = () => header?.classList.toggle('is-scrolled', window.scrollY > 12);
   updateHeader();
@@ -13,9 +14,13 @@
     menuButton?.setAttribute('aria-expanded', 'false');
     menuButton?.setAttribute('aria-label', 'Open navigation');
     body.classList.remove('menu-open');
+    body.style.top = '';
+    window.scrollTo(0, savedScrollY);
   };
 
   const openMenu = () => {
+    savedScrollY = window.scrollY;
+    body.style.top = `-${savedScrollY}px`;
     nav?.classList.add('open');
     menuButton?.setAttribute('aria-expanded', 'true');
     menuButton?.setAttribute('aria-label', 'Close navigation');
