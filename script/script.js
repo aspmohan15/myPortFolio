@@ -15,7 +15,7 @@
     menuButton?.setAttribute('aria-label', 'Open navigation');
     body.classList.remove('menu-open');
     body.style.top = '';
-    if (restoreScroll) window.scrollTo({ top: savedScrollY, left: 0, behavior: 'instant' });
+    if (restoreScroll) window.scrollTo({ top: savedScrollY, left: 0, behavior: 'auto' });
   };
 
   const openMenu = () => {
@@ -49,7 +49,7 @@
       event.preventDefault();
       closeMenu({ restoreScroll: false });
       window.requestAnimationFrame(() => {
-        window.scrollTo({ top: savedScrollY, left: 0, behavior: 'instant' });
+        window.scrollTo({ top: savedScrollY, left: 0, behavior: 'auto' });
         window.requestAnimationFrame(() => {
           target.scrollIntoView({ behavior: 'smooth', block: 'start' });
           if (window.location.hash !== href) history.pushState(null, '', href);
